@@ -1,4 +1,4 @@
-package com.financetracker.model;
+package com.financetracker.model.entry;
 
 import com.financetracker.enums.EntryCategory;
 import com.financetracker.enums.PaymentMethod;

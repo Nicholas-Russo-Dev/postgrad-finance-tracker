@@ -4,6 +4,6 @@ public enum EntryCategory {
     // Expenses
     RENT, FOOD, TRANSPORT, SUBSCRIPTIONS, UTILITIES, HEALTHCARE, ENTERTAINMENT,
 
-    // com.financetracker.model.Income
+    // Income
     SALARY, FREELANCE, INVESTMENT, OTHER
 }
